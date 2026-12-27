@@ -1,0 +1,7 @@
+{
+  "name": "CinéLab 2BAC BIOF - Facteurs Cinétiques & Réactions 3D",
+  "description": "Simulation 3D interactive des facteurs cinétiques et transformations chimiques lentes et rapides pour le programme de 2ème BAC BIOF Maroc (Sciences Physiques, SVT, SM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
